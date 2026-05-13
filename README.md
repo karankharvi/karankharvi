@@ -32,8 +32,7 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ### Hostel Management System using DBMS (Mini Project) **Group of 3 | November 2025 - December 2025**
 - Developed an DBMS-based Hostel Management System
-- [Link to Project Repository used for our reference purposes]
-(https://github.com/shashiben/Hostel-Management)
+- [Link to Project Repository used for our reference purposes](https://github.com/shashiben/Hostel-Management)
 
 ---
 
