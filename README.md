@@ -1,6 +1,3 @@
-# karankharvi-
-Brief details about me
-
 # 👋 Hi there, I am Karan Kharvi 
 
 **B.Tech Computer Science Student** | Aspiring Analytics & Product Enthusiast | Power BI, SQL & Prompt Engineering | Passionate about Innovation & Emerging Technologies | Analytical Problem Solver
@@ -29,12 +26,13 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ## 💼 Experience & Projects
 
-### Air Mouse using IoT (Mini Project)
-**Group of 5 | October 2025 - November 2025**
-- Developed an IoT-based air mouse application
-- [Link to Project Repository](https://github.com/Mohit-kumar-007/Air-mouse)
+### Air Mouse using IoT (Mini Project) **Group of 5 | October 2025 - November 2025**
+- Developed an IoT-based air mouse device
+- [Link to Project Repository used for our reference purposes](https://github.com/Mohit-kumar-007/Air-mouse)
 
-
+### Hostel Management System using DBMS (Mini Project) **Group of 3 | November 2025 - December 2025**
+- Developed an DBMS-based Hostel Management System
+- [Link to Project Repository used for our reference purposes] https://github.com/shashiben/Hostel-Management
 
 ---
 
