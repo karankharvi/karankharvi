@@ -45,7 +45,7 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ### Web Development
 - Frontend: HTML, CSS, JavaScript
-- Databases: MySQL, MongoDB
+- Databases: MySQL
 
 ### IoT & Hardware
 - Arduino, Raspberry Pi
@@ -60,11 +60,13 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ## 📚 Courses & Certifications
 
-• NPTEL - Introduction to Soft Computing | NPTEL (Jan-Mar 2026) 
+• Columbia+ The Art of Opinion Writing | Columbia+ (May 2026)
 
 • EF Education First - EF SET English Certificate (C1 Advanced) | EF Education First (Apr 2026) 
 
 • Infosys Springboard - Introduction to Cloud Computing & Cloud Computing Fundamentals | Infosys Springboard (Apr 2026) 
+
+• NPTEL - Introduction to Soft Computing | NPTEL (Jan-Mar 2026) 
 
 • Tata - GenAI Powered Data Analytics Job Simulation | Forage (Mar 2026) 
 
