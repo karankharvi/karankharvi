@@ -89,13 +89,5 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karankharvi&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karankharvi&layout=compact&theme=radical)
-
----
-
 **Last Updated:** May 13, 2026
 
