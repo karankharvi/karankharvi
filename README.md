@@ -29,10 +29,12 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 ### Air Mouse using IoT (Mini Project) **Group of 5 | October 2025 - November 2025**
 - Developed an IoT-based air mouse device
 - [Link to Project Repository used for our reference purposes](https://github.com/Mohit-kumar-007/Air-mouse)
+- [Link to our Project](https://www.linkedin.com/posts/karan-kharvi-81b62332a_mini-project-air-mouse-using-esp32-ugcPost-7394027906773151744-AEtJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFMHotcB27ZHs18NZSGseg41fwlonWVzee0)
 
 ### Hostel Management System using DBMS (Mini Project) **Group of 3 | November 2025 - December 2025**
 - Developed an DBMS-based Hostel Management System
 - [Link to Project Repository used for our reference purposes](https://github.com/shashiben/Hostel-Management)
+- [Link to our Project](https://www.linkedin.com/posts/karan-kharvi-81b62332a_dbms-miniproject-engineering-ugcPost-7402247213155819520-ZJos?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFMHotcB27ZHs18NZSGseg41fwlonWVzee0)
 
 ---
 
