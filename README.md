@@ -63,29 +63,29 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 ---
 
 ## 📚 Courses & Certifications
-•	Udemy | AI for Business Analysts - The Complete Course | Udemy (June 2026)
+• [Udemy | AI for Business Analysts - The Complete Course | Udemy (June 2026)](https://springboard.udemy.com/certificate/UC-4c40011f-92ba-4285-a515-0cd8d9cc8838/?utm_campaign=email&utm_medium=email&utm_source=sendgrid.com)
 
-• Columbia+ The Art of Opinion Writing | Columbia+ (May 2026)
+• [Columbia+ The Art of Opinion Writing | Columbia+ (May 2026)](https://badges.plus.columbia.edu/98657697-d73f-4195-8786-db0a6efb9302)
 
-• EF Education First - EF SET English Certificate (C1 Advanced) | EF Education First (Apr 2026) 
+• [EF Education First - EF SET English Certificate (C1 Advanced) | EF Education First (Apr 2026)](https://cert.efset.org/en/x8LYb3)
 
-• Infosys Springboard - Introduction to Cloud Computing & Cloud Computing Fundamentals | Infosys Springboard (Apr 2026) 
+• [Infosys Springboard - Introduction to Cloud Computing & Cloud Computing Fundamentals | Infosys Springboard (Apr 2026)](https://verify.onwingspan.com)
 
-• NPTEL - Introduction to Soft Computing | NPTEL (Jan-Mar 2026) 
+• [NPTEL - Introduction to Soft Computing | NPTEL (Jan-Mar 2026)](https://storage.googleapis.com/2026-mar-halltickets/certificate-generation-mar26/runs/staging-run-04/noc26-cs44/NOC26CS44S56220017403160435.pdf) 
 
-• Tata - GenAI Powered Data Analytics Job Simulation | Forage (Mar 2026) 
+• [Tata - GenAI Powered Data Analytics Job Simulation | Forage (Mar 2026)](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_ns7SFTsaAY9MYuYkC_1772955936916_completion_certificate.pdf) 
 
 • EBSCO Training on VTU - EBSCO & AMA | EBSCO Information Services (Feb 2026) 
 
-• Salesforce Trailhead Agentblazer Innovator 2026 | Salesforce Trailhead (Feb 2026) 
+• [Salesforce Trailhead Agentblazer Innovator 2026 | Salesforce Trailhead (Feb 2026)](https://www.salesforce.com/trailblazer/h50svxwr8tlwebfblx) 
 
-• LinkedIn Learning Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques | LinkedIn Learning (Nov 2025) 
+• [LinkedIn Learning Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques | LinkedIn Learning (Nov 2025)](https://lnkd.in/g2bwhSUg) 
 
-• Simplilearn Digital Marketing Strategy | Simplilearn (Nov 2025) 
+• [Simplilearn Digital Marketing Strategy | Simplilearn (Nov 2025)](https://simpli.app.link/J8tiFOXEbYb) 
 
-• Tata - Cybersecurity Analyst Job Simulation | Forage (Aug 2025) 
+• [Tata - Cybersecurity Analyst Job Simulation | Forage (Aug 2025)](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gmf3ypEXBj2wvfQWC_ifobHAoMjQs9s6bKS_ns7SFTsaAY9MYuYkC_1754380153864_completion_certificate.pdf) 
 
-• Columbia+ Prompt Engineering & Programming with OpenAI | Columbia+ (Jul 2025) 
+• [Columbia+ Prompt Engineering & Programming with OpenAI | Columbia+ (Jul 2025)](https://badges.plus.columbia.edu/99b50308-be1a-44b3-a5ac-7242d00a67e5) 
 
 ---
 
@@ -95,8 +95,3 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 - Problem-solving
 - Gaming
 - Reading tech blogs and documentation
-
----
-
-**Last Updated:** May 13, 2026
-
