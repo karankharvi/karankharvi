@@ -1,6 +1,6 @@
 # 👋 Hi there, I am Karan Kharvi 
 
-**B.Tech Computer Science Student** | Aspiring Analytics & Product Enthusiast | Power BI, SQL & Prompt Engineering | Passionate about Innovation & Emerging Technologies | Analytical Problem Solver
+**B.Tech Computer Science Student** | Aspiring Analytics & Product Enthusiast | Power BI, SQL & Prompt Engineering | Passionate about Innovation & Emerging Technologies
 
 ---
 
@@ -54,11 +54,16 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ### Tools & Technologies
 - Git & GitHub
+- Power BI
+- DBMS
+- Data Analytics (Basics)
+- Prompt Engineering
 - Visual Studio Code
 
 ---
 
 ## 📚 Courses & Certifications
+•	Udemy | AI for Business Analysts - The Complete Course | Udemy (June 2026)
 
 • Columbia+ The Art of Opinion Writing | Columbia+ (May 2026)
 
