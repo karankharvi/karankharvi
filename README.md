@@ -73,9 +73,7 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 • [NPTEL - Introduction to Soft Computing | NPTEL (Jan-Mar 2026)](https://storage.googleapis.com/2026-mar-halltickets/certificate-generation-mar26/runs/staging-run-04/noc26-cs44/NOC26CS44S56220017403160435.pdf) 
 
-• [Tata - GenAI Powered Data Analytics Job Simulation | Forage (Mar 2026)](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_ns7SFTsaAY9MYuYkC_1772955936916_completion_certificate.pdf) 
-
-• EBSCO Training on VTU - EBSCO & AMA | EBSCO Information Services (Feb 2026) 
+• [Tata - GenAI Powered Data Analytics Job Simulation | Forage (Mar 2026)](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_ns7SFTsaAY9MYuYkC_1772955936916_completion_certificate.pdf)
 
 • [Salesforce Trailhead Agentblazer Innovator 2026 | Salesforce Trailhead (Feb 2026)](https://www.salesforce.com/trailblazer/h50svxwr8tlwebfblx) 
 
