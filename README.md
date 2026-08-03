@@ -1,4 +1,4 @@
-# 👋 Hi there, I am Karan Kharvi 
+# 👋 Hi there, I am Karan Kharvi. 
 
 **B.Tech Computer Science Student** | Aspiring Analytics & Product Enthusiast | Power BI, SQL & Prompt Engineering | Passionate about Innovation & Emerging Technologies
 
