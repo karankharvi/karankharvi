@@ -24,7 +24,11 @@ I'm a passionate computer science student with expertise in IoT and DBMS-based p
 
 ---
 
-## 💼 Experience & Projects
+## Projects
+
+### QR-iShield: An Intelligent URL Reputation and Automated Risk Classification System for UPI-based QR code Phishing Detection (Major Project) **Group of 4 | February 2026 - December 2026**
+- Developed an QR-code threat detection app for UPI payments
+- [Link to our Project](https://github.com/karankharvi/QRShield-Final-Year-B.E-CSE-Major-Project)
 
 ### Air Mouse using IoT (Mini Project) **Group of 5 | October 2025 - November 2025**
 - Developed an IoT-based air mouse device
